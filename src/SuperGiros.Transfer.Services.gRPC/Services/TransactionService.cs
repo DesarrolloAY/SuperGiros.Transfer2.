@@ -1,7 +1,7 @@
 using AutoMapper;
 using Grpc.Core;
 using MediatR;
-using Microsoft.AspNetCore.Authorization; // <-- Agregado para habilitar [Authorize] CAMBIO
+using Microsoft.AspNetCore.Authorization; // <-- Agregado para habilitar [Authorize] CAMBIOOOOO
 using SuperGiros.Transfer.Services.gRPC.Protos;
 using SuperGiros.Transfer.Application.UseCases.Features.Transaction.Commands.CreateTransaction;
 using SuperGiros.Transfer.Application.UseCases.Features.Transaction.Commands.CancelTransaction;
